@@ -1,0 +1,35 @@
+System Report - Thu Oct 16 10:15:01 AM IST 2025
+-------------------------
+Disk usage:
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           785M  2.2M  783M   1% /run
+/dev/nvme0n1p6  111G   23G   82G  22% /
+tmpfs           3.9G     0  3.9G   0% /dev/shm
+tmpfs           5.0M  8.0K  5.0M   1% /run/lock
+efivarfs        100K   77K   19K  81% /sys/firmware/efi/efivars
+/dev/nvme0n1p5  1.1G  6.2M  1.1G   1% /boot/efi
+tmpfs           785M  128K  785M   1% /run/user/1000
+
+Memory info:
+               total        used        free      shared  buff/cache   available
+Mem:           7.7Gi       3.5Gi       1.7Gi       642Mi       3.0Gi       4.2Gi
+Swap:          4.0Gi          0B       4.0Gi
+
+CPU info:
+Model name:                              Intel(R) Core(TM) i5-8250U CPU @ 1.60GHz
+
+Top 5 mem process:
+    PID COMMAND         %MEM
+   4602 Isolated Web Co  7.1
+   3178 firefox          6.8
+   4933 soffice.bin      6.3
+   1429 mysqld           4.9
+   2405 gnome-shell      4.6
+
+Top 5 cpu process:
+    PID COMMAND         %CPU
+   8411 ps               400
+   3178 firefox         15.4
+   2405 gnome-shell     10.1
+   7125 Isolated Web Co  6.5
+   4602 Isolated Web Co  4.5
